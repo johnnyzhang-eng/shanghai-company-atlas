@@ -1,0 +1,8 @@
+name,domain,kind,source,date,url,detail
+汐桥航运数据(示例),harbor.example,team,团队介绍,2026-11-25,https://harbor.example/team,上海团队维护船期与港口数据。
+汐桥航运数据（示例）,,campus,校园项目页,2026-12-03,https://harbor.example/campus,有应届生培训计划。
+岚格工业视觉（示例）,,business,产品说明,2026-11-08,https://lens.example/product,产线图像标注与质量回溯。
+岸序零售研究（示例）,,team,团队介绍,2026-12-07,https://store.example/team,上海设调研与分析团队。
+,lens.example,directory,行业名录,2026-11-09,https://expo.example/35,两家企业共用域名，保留原始线索。
+鹭湾供应链（示例）,bay.example,business,行业展会,2026-11-18,https://expo.example/18,冷藏车队调度与路径优化。
+岚格工业视觉（示例）,harbor.example,business,待核名单,2026-11-22,https://expo.example/36,公司名称与域名冲突，需回查。

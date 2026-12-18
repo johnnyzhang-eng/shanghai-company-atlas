@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="从公司开始找机会。查看上海公司登记样本，追溯公开名录如何汇入主表，并复核岗位信息。">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>上海公司图谱 · Shanghai Company Atlas</title>
+<style>/* CSS */</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="brand" href="#flow" aria-label="上海公司图谱首页"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="1" y="1" width="34" height="34" rx="9" fill="#0c4b4b"/><path d="M7 26V17L13 14V26M16 26V10L21 7V26M24 26V17L29 13V26" fill="#a5e4ce"/><circle cx="26.5" cy="9.5" r="2.3" fill="#ffae71"/></svg><b>上海公司图谱</b></a><nav aria-label="主导航"><a href="#flow">来源图谱</a><a href="#directory">公司名录</a><a href="#jobs">岗位复核</a><a href="#method">验证方法</a></nav><a class="gh" href="https://github.com/johnnyzhang-eng/shanghai-company-atlas" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></header>
+<main class="wrap">
+<section id="flow">
+<div class="intro"><div><div class="over">SHANGHAI COMPANY ATLAS <span>/</span> 01</div>
+<h1>上海公司图谱</h1><p>先找公司，再核对岗位。沿着每条流线，看一批公开名录如何汇入主表。</p></div>
+<svg class="sky" viewBox="0 0 510 105" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round">
+<circle cx="337" cy="42" r="31" fill="#f4d7ad" stroke="none"/><path d="M1 91H508M29 91V72H50V91M55 91V59H68V91M68 69H85V91M90 91V52L107 44V91M100 48V91M135 91l12-37V38l2-28 2 28v16l13 37M149 1V27M143 91l6-30 6 30M173 91V71H187V91M187 65H201V91M206 91V52H222V91M227 91V64H237V91M237 91V47H247V33H255V47H265V91M251 21V33M272 91V21H290L296 91M277 27H286L283 37H279ZM302 91Q302 50 319 6L330 11Q316 51 332 91ZM319 6Q316 53 308 91M341 91V54H359V91M366 91V68H386V91M397 91V53L418 62V91M422 91V76H445V91M450 91V69H464V91M481 91V77H489V91"/>
+<g fill="#e8f1eb"><circle cx="149" cy="30" r="5"/><circle cx="149" cy="55" r="11"/></g><path d="M125 91l24-26 23 26M27 97H233M343 98H494M269 95H322M108 101H155M391 102H430"/></svg></div>
+<article class="panel diagram"><div class="paneltop"><div><b>名录来源与去向</b><span class="date">2026.12.16 快照</span></div><button id="reset" class="plain">↺ 重置筛选</button></div>
+<div class="mobile-note">在下方图表中选择来源、网站数或标签</div>
+<div class="scroll"><svg id="chart" viewBox="0 0 1140 310" aria-label="六类来源按名称关联到主表。点击节点筛选下方分布。" role="group"></svg></div>
+<div id="nodes"></div>
+<div id="context" aria-live="polite"></div></article>
+<div class="duo"><article class="panel"><div id="left"></div></article><article class="panel"><div id="right"></div></article></div>
+<div class="footnote" id="flowNote"></div>
+</section>
+<section id="directory" hidden></section><section id="jobs" hidden></section><section id="method" hidden></section>
+</main>
+<footer class="wrap"><span>上海公司图谱　/　Shanghai Company Atlas</span><a href="#method">数据来源与局限 ↗</a></footer>
+<script type="application/json" id="dataset">__PACKET__</script>
+<script>/* JS */</script>
+</body></html>

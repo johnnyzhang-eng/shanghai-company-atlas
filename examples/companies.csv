@@ -1,0 +1,6 @@
+id,name,domain,industry,city,summary
+c01,汐桥航运数据（示例）,harbor.example,航运物流,上海,为船代和货主提供到港时间预测。
+c02,岚格工业视觉（示例）,lens.example,工业视觉,上海,为生产线提供缺陷检测和设备监控。
+c03,岸序零售研究（示例）,store.example,零售研究,上海,分析门店客流与促销效果。
+c04,岚格设备服务（示例）,lens.example,设备服务,苏州,提供现场巡检与设备保养。
+c05,鹭湾供应链（示例）,bay.example,供应链,上海,为冷链配送规划线路。

@@ -1,0 +1,7 @@
+company_id,title,city,track,min_years,date,url
+c01,数据工程师,上海,campus,0,2026-12-01,https://harbor.example/jobs/42?utm_source=board
+c01,数据工程师,上海,campus,0,2026-12-03,https://harbor.example/jobs/42
+c01,数据工程师,杭州,campus,0,2026-12-03,https://harbor.example/jobs/43
+c02,Junior 视觉算法工程师,Shanghai,general,3,2026-12-01,https://lens.example/jobs/66
+c03,商业分析实习生,上海,intern,0,2026-12-07,https://store.example/jobs/9
+c03,数据分析师,,general,,2026-12-07,https://store.example/jobs/10
