@@ -1,0 +1,552 @@
+{
+  "as_of": "2026-12-19",
+  "directory_date": "2026-12-18",
+  "rows": [
+    {
+      "lei": "655600LFUPP3EXG9AF72",
+      "kind": "district_candidate",
+      "value": "浦东新区",
+      "source": "https://www.wind.com.cn/portal/common/html/service-terms.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "836800GQBJYJ01XITE20",
+      "kind": "district_candidate",
+      "value": "虹口区",
+      "source": "https://www.shhk.gov.cn/qyfwy/030004/20260311/bc59b6a7-e043-4682-b4ca-639e8fd6efc3.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "5493008JANZCRXVR3V50",
+      "kind": "division_hq_announcement",
+      "value": "2026-03：浦东第 42 批中国区事业部总部",
+      "source": "https://www.shanghai.gov.cn/nw15343/20260324/40072a8a66ec4b86aa4627b002106e50.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "5493008K5YM3DYHMFP82",
+      "kind": "division_hq_announcement",
+      "value": "2026-03：浦东第 42 批中国区事业部总部",
+      "source": "https://www.shanghai.gov.cn/nw15343/20260324/40072a8a66ec4b86aa4627b002106e50.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "213800EQSNPGU8QWSF21",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "213800Z475SUIFEKI251",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "3003000B363Y16A99Q48",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300145JZKQZO13H90",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "3003001M6G0N2J5CN916",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "3003003I9VMHWSNNVK76",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "3003005S8Q604VP1TG80",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "3003007B6A7HSF8CKY09",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300BBF3H1LKFFSW57",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300BCVBZEY2DKAO13",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300CP1MC3BML0JT83",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300E7TFJEPJVWS725",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300G0LCC0PRLYMN91",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300HIXVKVLGQLY820",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300JGHCHAAH6VZU98",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300L36FLCKN0WXW06",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300LW0MCUUE4T5727",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300M1RWO5IF4HVK73",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300M6JC23UUM9IN72",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300MPC4YHAO7JBQ91",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300PY80PB94UN2O34",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300Q8JTE4AIIAGE03",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300QF9LB9KZ188A33",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300SOV8T2H5GKIN86",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300V6KESADUBWT306",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300WILI2S0MCID293",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300WLOXT0RJ8PSQ18",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300X430IHXIYTGZ12",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300XKEUCZP5IPO874",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300XPC2CWBX6BZQ39",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300ZFBVZSAWQ8PG89",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "4B6W9E70Z3BWWC028V41",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "52990033LTT0DSY3WU49",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "529900BSORQNE9AG1O51",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "5493001ZE72S70KKJE37",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "549300D6O6NNEFBT8J56",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "549300I6YSWZCXLIBW83",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "549300S78TIGLK3FRR65",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "549300XBOKSGW93F9W41",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "549300YC3S8GF86NFL61",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "836800AS6AS74JE47S17",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "9845007043F109FEEA96",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "98450087AQ0IODE1EB16",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "984500AB0FB1ACE90542",
+      "kind": "employment_survey_2024",
+      "value": "列入 2024 年浦东新区月度就业监测单位名单",
+      "source": "https://www.pudong.gov.cn/zwgk/tjj_gkml_zdgz_gsgg/2024/26/322553.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "836800SZ841LHBADLP09",
+      "kind": "former_legal_name",
+      "value": "曾用名：悦锦软件系统（上海）有限公司",
+      "source": "https://stcsm.sh.gov.cn/cmsres/7e/7e5cc038c84b40c59ea465bb2a39c755/31ccc3a394e327183cc3d8a87e958edf.pdf#page=2",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "529900JOJS8992HXQF46",
+      "kind": "group_transaction",
+      "value": "2025-03-26：西门子公告完成收购 Altair Engineering Inc.",
+      "source": "https://news.siemens.com/en-gb/siemens-altair-engineering-closing/",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "836800SZ841LHBADLP09",
+      "kind": "historical_roster_area",
+      "value": "2023 年专精特新第四批名单标注闵行区",
+      "source": "https://www.sheitc.sh.gov.cn/zxqy/20240218/b082a6cdeb4147fc905bc01ba61b74b7.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300HIXVKVLGQLY820",
+      "kind": "innovation_platform",
+      "value": "2026-11：浦东报道认定为开放式创新平台",
+      "source": "https://www.shanghai.gov.cn/nw15343/20261124/e1822d3ed0e94bcd8a2d767b796d1488.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300I7DOUYKKD1OA07",
+      "kind": "rd_center_award",
+      "value": "2026-11-18：上海市第 43 批外资研发中心颁证",
+      "source": "https://www.xuhui.gov.cn/xwzx_zybd/20261123/577749.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "254900D139OL0B7KIR57",
+      "kind": "regional_hq_announcement",
+      "value": "2026-03：浦东第 42 批中国区总部",
+      "source": "https://www.shanghai.gov.cn/nw15343/20260324/40072a8a66ec4b86aa4627b002106e50.html",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "213800EQSNPGU8QWSF21",
+      "kind": "regional_hq_roster",
+      "value": "列于浦东跨国公司地区总部历史名录",
+      "source": "https://www.pudong.gov.cn/pudong-interaction-front/xyfn/list?menuTag=6&type=6",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "836800SGRACVRREPG617",
+      "kind": "regional_hq_roster",
+      "value": "列于浦东跨国公司地区总部历史名录",
+      "source": "https://www.pudong.gov.cn/pudong-interaction-front/xyfn/list?menuTag=6&type=6",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "3003007ECHTV4UJW8436",
+      "kind": "software_growth_2023",
+      "value": "列入 2023 年上海软信业高成长百家",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "3003004JE3Q2DFDH7391",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "3003005DA0MY6JMAU579",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "3003006CZWLOO7AVOP62",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "3003009JTIGZ9WX66R62",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300JYTEK7LMXD9124",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300K8XDZQU1VNE177",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300M61YN8TL1KDU63",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300NIFA3100062450",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300NIFA3100062547",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300TAPEDMG3FF9T41",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300Z2002231000013",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300Z2003431000011",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "300300Z2005731000088",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "54930066GKQT8PG1PO49",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "655600LFUPP3EXG9AF72",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "8368001H64HRBLPSZN66",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "836800GUQS7ZODYNC204",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "836800KCAWTWXEY76Y60",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "836800LXIVORZ0JMO261",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "836800NHTOE5QDNSK245",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    },
+    {
+      "lei": "836800ZFB0ZEK3KKW487",
+      "kind": "software_revenue_2023",
+      "value": "列入 2023 年上海软信业营收百强",
+      "source": "https://www.shanghai.gov.cn/gwk/search/content/71d79aecbc524b3c99b0521801a3b1a4",
+      "observed_on": "2026-12-19"
+    }
+  ]
+}

@@ -9,8 +9,8 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 ALLOW = re.compile(
     r"(?:README\.md|\.gitignore|\.github/workflows/checks\.yml|"
-    r"docs/(?:\.nojekyll|evaluation\.md|method\.md|index\.html|atlas\.png)|"
-    r"data/(?:flow|shanghai)\.json|examples/(?:companies|evidence|jobs)\.csv|"
+    r"docs/(?:\.nojekyll|evaluation\.md|observations\.md|method\.md|index\.html|atlas\.png)|"
+    r"data/(?:flow|shanghai|observations)\.json|examples/(?:companies|evidence|jobs)\.csv|"
     r"(?:jobhunter|scripts|tests)/[a-z_0-9]+\.py|web/(?:index\.html|flow\.js|pages\.js|style\.css))"
 )
 CHECKS = {

@@ -2,7 +2,7 @@
 
 **先选值得研究的公司，再核对具体岗位。** 一个能离线运行的上海公司研究工具。可以从名称线索和登记地区建立短名单，查明每项信息的出处，给条件不全的岗位留下复核位置。
 
-[打开交互图谱](https://johnnyzhang-eng.github.io/shanghai-company-atlas/) · [公司名录](https://johnnyzhang-eng.github.io/shanghai-company-atlas/#directory) · [统计口径](docs/method.md) · [效果验证方案](docs/evaluation.md)
+[打开交互图谱](https://johnnyzhang-eng.github.io/shanghai-company-atlas/) · [公司名录](https://johnnyzhang-eng.github.io/shanghai-company-atlas/#directory) · [统计口径](docs/method.md) · [公司补证](docs/observations.md) · [效果验证方案](docs/evaluation.md)
 
 [![上海公司图谱的公开名录来源、按名关联、重复行和标签分布](docs/atlas.png)](https://johnnyzhang-eng.github.io/shanghai-company-atlas/)
 
@@ -20,7 +20,14 @@
 | 公司名录 | 根据 [GLEIF 开放数据](https://www.gleif.org/en/about/open-data/) 另行构建。2026-12-18 快照含 3,554 条，提供 LEI 原件入口 | 整个主表、实际办公地点、公司优劣或当前在招 |
 | 岗位复核 | 5 家虚构公司、7 行来源、6 行岗位。按公司和链接去重后保留 5 个岗位 | 实时职位、真实投递或面试结果 |
 
-三个入口的样本独立。历史图谱只分发聚合计数，不包含历史公司清单。可复算汇总、重放小型测试数据，无法只靠此仓库逐行复审历史原件。
+上述三个入口的样本独立。历史图谱只分发聚合计数，不包含历史公司清单。可复算汇总、重放小型测试数据，无法只靠此仓库逐行复审历史原件。
+
+### 公司补证
+
+[公司补证](docs/observations.md)是对公开 LEI 样本的独立证据层，不改变名录基表。首批
+包括政府名录交叉匹配、总部／研发等公告、历史名称和登记区候选。每条只记可复核的
+事实摘要、LEI、观察日和原件链接；不复制原始榜单，不把历史入表当作当前经营或在招。
+可下载[机器可读 JSON](data/observations.json)。
 
 ## 在本地运行
 

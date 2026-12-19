@@ -17,4 +17,5 @@ jobs:
       - run: python3 scripts/build_site.py && git diff --exit-code --stat -- docs/index.html
       - run: python3 -m jobhunter --input examples --out private/ci
       - run: python3 -m jobhunter.evaluate demo
+      - run: python3 scripts/build_observations.py --check
       - run: python3 scripts/check_public.py
